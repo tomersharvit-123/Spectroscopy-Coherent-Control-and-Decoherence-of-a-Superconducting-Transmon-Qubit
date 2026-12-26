@@ -8,7 +8,7 @@ We measured a superconducting transmon qubit (Q2) on the `qolab` quantum compute
 
 The code uses Python 3.12 with numpy, pandas, openpyxl, scipy and matplotlib. The notebooks also use qm-qua, qualang-tools and iqcc-cloud-client. Download the whole repository and keep the folders as they are.
 
-**To make the figures of the paper,** run the scripts in `REPORT`, for example `python REPORT/figures_qubit.py`. The figures are saved in `REPORT` as PDF files, and the numbers of the tables are printed.
+**To make the figures of the paper,** run the scripts in `REPORT`, for example `python REPORT/figures_qubit.py`. The figures are saved in `REPORT` as PDF files, and the results of the fits are printed. A few numbers in the tables, like the quality factors of the resonator, are printed only by the notebooks.
 
 **To run the analysis in the notebooks,** run only the analysis cells. They read the data files and don't connect to the quantum computer.
 - Sections 3 and 4: every analysis cell runs by itself.
