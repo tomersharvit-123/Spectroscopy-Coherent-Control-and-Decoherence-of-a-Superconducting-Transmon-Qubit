@@ -1,0 +1,15 @@
+{
+  "qubit": "Q2",
+  "f_q_Hz": 4939062208.330282,
+  "f_q_err_Hz": 23822.4106440991,
+  "linewidth_FWHM_Hz": 3591658.2870814926,
+  "linewidth_err_Hz": 78540.97312405898,
+  "drive_amp": 0.5,
+  "fit_chi2_red": 1.112002156366939,
+  "fit_p_value": 0.04597103266545939,
+  "fit_error_scale": 1.0,
+  "frequency_resolution_Hz": 0.5,
+  "f_q_config_Hz": 5105937861.840438,
+  "delta_from_config_Hz": -166875653.51015568,
+  "delta_from_config_err_Hz": 23822.4106440991
+}

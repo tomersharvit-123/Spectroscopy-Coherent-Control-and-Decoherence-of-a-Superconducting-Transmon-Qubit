@@ -1,0 +1,10 @@
+{
+  "qubit": "Q2",
+  "res_element": "Q2.resonator",
+  "resonator": "R2",
+  "f_res_wide_Hz": 6000250000.0,
+  "f_res_wide_err_Hz": 125000.0,
+  "f_config_Hz": 6000430000.0,
+  "distance_from_config_Hz": -180000.0,
+  "distance_from_config_err_Hz": 125000.0
+}

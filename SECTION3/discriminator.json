@@ -1,0 +1,18 @@
+{
+  "rule": "state 1 if I*cos(angle) + Q*sin(angle) > threshold",
+  "angle_rad": -0.5151268704966104,
+  "angle_err_rad": 0.003802585345223211,
+  "threshold": 0.00030367799339472686,
+  "threshold_err": 2.796446176213574e-06,
+  "F_RO": 0.9415,
+  "F_RO_err": 0.0016527634434485778,
+  "xy_IF_Hz": -260937792,
+  "xy_LO_Hz": 5200000000.0,
+  "readout_IF_Hz": -149883617,
+  "readout_LO_Hz": 6150000000.0,
+  "readout_length_ns": 2000,
+  "readout_amp_fs": 0.005847747738452112,
+  "flux_bias_V": -0.9632853510621263,
+  "pi_pulse_from": "rabi_time_sweep_20261223_154224.xlsx",
+  "from_file": "single_shots_20261223_154311.xlsx"
+}

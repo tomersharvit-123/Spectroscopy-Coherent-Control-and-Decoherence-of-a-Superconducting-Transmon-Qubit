@@ -1,0 +1,11 @@
+{
+  "qubit": "Q2",
+  "res_element": "Q2.resonator",
+  "readout_LO_Hz": 6150000000.0,
+  "readout_IF_Hz": -149883617,
+  "readout_freq_Hz": 6000116383.0,
+  "readout_freq_err_Hz": 905.0399665327063,
+  "readout_IF_resolution_Hz": 0.5,
+  "kappa_Hz": 238688.85479252847,
+  "kappa_err_Hz": 1995.0305962501352
+}

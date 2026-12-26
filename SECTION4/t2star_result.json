@@ -1,0 +1,12 @@
+{
+  "T2star_us": 1.8664591392546215,
+  "T2star_err_us": 0.05388437713279433,
+  "envelope": "exponential x Gaussian",
+  "error_type": "propagated fit",
+  "qubit_offset_kHz": -426.2599744665945,
+  "qubit_offset_err_kHz": 5.426532440921995,
+  "f_qubit_Hz": 4939062208.330282,
+  "f_qubit_ramsey_Hz": 4938635948.355816,
+  "flux_bias_V": -0.9632853510621263,
+  "from_file": "ramsey_sweep_20261223_160611.xlsx"
+}
